@@ -1,0 +1,109 @@
+
+        
+        <div class = "divContentMenu">
+            <nav class = "sideMenu">
+                <h3 style="text-align:center; margin-bottom: 0; background-color:rgb(165, 198, 227); padding: 20px; box-sizing: border-box;">Side Menu</h3>
+                <ul>
+                    <li><a href="/" >Home Page <span>></span></a></li>
+                    <li><a href="/find-dog">Find a dog <span>></span></a></li>
+                    <li><a href="/find-cat">Find a cat <span>></span></a></li>
+                    <li><a href="/dog-care">Dog Care <span>></span></a></li>
+                    <li><a href="/cat-care" >Cat Care <span>></span></a></li>
+                    <li><a href="/pet-to-giveaway" class="active">Have a pet to give away <span>></span></a></li>
+                    <li><a href="/contact">Contact Us <span>></span></a></li>
+                    <li><a href="/create-account" > Create Account <span>></span></a></li>
+                    <!--LOGOUT_LINK-->
+                </ul>
+                
+            </nav>
+
+            <section class = "contentArea">
+                <h1> Have a pet to give away </h1>
+                <form method = "POST" action = "/processPetGiveaway" class="dropdownMenu" name = "petGiveawayForm" onsubmit="return validatePetGiveawayForm()">
+                    <label>
+                        Is it a cat or dog? <br><br>
+                        <select name = "petType" id = "pet_type">
+                            <option value = "invalid" disabled selected hidden> Select an option </option>
+                            <option value="dog">Dog</option>
+                            <option value="cat">Cat</option>
+                        </select>
+                    </label>
+                    <br><br>
+                    <label>
+                        Breed of animal:
+                        <input type = "text" name = "breed" id = "animal_breed" placeholder = "(Specify if it's a mix)" >
+                    </label>
+                    <br>
+                    <label>
+                        Age of animal:
+                        <input type = "text" name = "age" id = "animal_age" placeholder = "Enter a number only" >
+                    </label>
+                    <br>
+                    <label>
+                        Animal gender:<br><br>
+                        <select name = "gender" id = "gender">
+                            <option value = "invalid" disabled selected hidden> Select an option </option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </label>
+                    <br><br>
+                    <label>
+                        Does it get along with other dogs?
+                    </label>
+                    <label>
+                        <input type = "radio" name = "alongDog" id = "yes_dog">
+                        Yes
+                    </label>
+                    <label>
+                        <input type = "radio" name = "alongDog" id = "no_dog">
+                        No
+                    </label>
+
+                    <br>
+                    <label>
+                        Does it get along with other cats?
+                    </label>
+                    <label>
+                        <input type = "radio" name = "alongCat" id = "yes_cat">
+                        Yes
+                    </label>
+                    <label>
+                        <input type = "radio" name = "alongCat" id = "no_cat">
+                        No
+                    </label>
+                    <br>
+                    <label>
+                        Does it get along with small children?
+                    </label>
+                    <label>
+                        <input type = "radio" name = "alongChild" id = "yes_child">
+                        Yes
+                    </label>
+                    <label>
+                        <input type = "radio" name = "alongChild" id = "no_child">
+                        No
+                    </label>
+                    <br><br>
+                    <textarea name = "bragAnimal" id = "animal_brag" placeholder = "Brag about the animal you are putting up for adoption!" rows="3" cols="50"></textarea>
+                    <br><br>
+                    <label>
+                        Owner's Name:<br><br>
+                        <input type = "text" name = "nameOwner" id = "owner_name" >
+                    </label>
+                    <br><br>
+                    <label>
+                        Owner's Email:<br><br>
+                        <input type = "email" name = "emailOwner" id = "owner_email" >
+                    </label>
+                    <br><br>
+                    <div class = "buttonContainer">
+                        <input type = "submit" value = "Submit" id = "submit">
+                        <input type = "reset" value = "Reset" id = "reset">
+                    </div>
+                    
+
+                </form>
+            </section>
+        </div>
+        

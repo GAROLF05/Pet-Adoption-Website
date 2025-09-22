@@ -1,0 +1,21 @@
+# Ignore text files containing sensitive user data
+BackEnd JS/txtFiles/
+
+# Optional: You can also ignore specific files instead
+# BackEnd JS/txtFiles/login.txt
+# BackEnd JS/txtFiles/availablePet.txt
+
+# Node.js dependencies (if you have them)
+node_modules/
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db

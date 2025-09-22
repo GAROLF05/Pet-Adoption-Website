@@ -1,0 +1,93 @@
+
+        <div class = "divContentMenu">
+            <nav class = "sideMenu">
+                <h3 style="text-align:center; margin-bottom: 0; background-color:rgb(165, 198, 227); padding: 20px; box-sizing: border-box;">Side Menu</h3>
+                <ul>
+                    <li><a href="/" >Home Page <span>></span></a></li>
+                    <li><a href="/find-dog" class="active">Find a dog <span>></span></a></li>
+                    <li><a href="/find-cat">Find a cat <span>></span></a></li>
+                    <li><a href="/dog-care">Dog Care <span>></span></a></li>
+                    <li><a href="/cat-care" >Cat Care <span>></span></a></li>
+                    <li><a href="/pet-to-giveaway">Have a pet to give away <span>></span></a></li>
+                    <li><a href="/contact">Contact Us <span>></span></a></li>
+                    <li><a href="/create-account" > Create Account <span>></span></a></li>
+                    <!--LOGOUT_LINK-->
+                </ul>
+
+                
+            </nav>
+
+            <!--Credit for image > Shuttershock: https://www.shutterstock.com/search/dog-wallpaper -->
+            <section class = "contentArea" style="background-image: url(https://www.shutterstock.com/image-vector/dog-seamless-pattern-paws-bones-600nw-2350264459.jpg);">
+                <h1> Find a dog </h1>
+                <form method = "POST" action = "/processPets" class="dropdownMenu" name = "AnimalForm" onsubmit="return validateAnimalForms()">
+                    <input type="hidden" name="petType" value="dog">
+                    <label>
+                        Breed of dog: <br><br>
+                        <!--Popular Dog Breeds taken from : https://www.google.com/search?q=popular+dog+breeds&oq=popular+dog+breeds&gs_lcrp=EgZjaHJvbWUyDggAEEUYORhDGIAEGIoFMgcIARAAGIAEMgcIAhAAGIAEMgcIAxAAGIAEMgcIBBAAGIAEMgcIBRAAGIAEMgcIBhAAGIAEMgcIBxAAGIAEMgcICBAAGIAEMgwICRAAGBQYhwIYgATSAQkxMjQwOWowajeoAgCwAgA&sourceid=chrome&ie=UTF-8-->
+                        <select name = "breed" id = "dog_breed" >
+                            <option value = "invalid" disabled selected hidden> Select an option </option>
+                            <option value = "Labrador Retriver">Labrador Retriver</option>
+                            <option value = "French Bulldog">French Bulldog</option>
+                            <option value = "German Sheppard">German Sheppard</option>
+                            <option value = "Golden Retriever">Golden Retriver</option>
+                            <option value = "Poodle">Poodle</option>
+                            <option value = "Beagle">Beagle</option>
+                            <option value = "Rottweiler">Rottweiler</option>
+                            <option value = "Corgi">Corgi</option>
+                            <option value = "dnm">Doesn't matter</option>
+                        </select>
+                    </label>
+                    <br><br>
+                    <label>
+                        Preferred age of dog:<br><br>
+                        <select name = "ageRange" id = "dog_age">
+                            <option value = "invalid" disabled selected hidden> Select an option </option>
+                            <option value = "range0-1">0 - 1</option>
+                            <option value = "range1-4">1 - 4</option>
+                            <option value = "range4-7">4 - 7</option>
+                            <option value = "range7-10">7 - 10</option>
+                            <option value = "range10+">10+</option>
+                            <option value = "dnm">Doesn't matter</option>
+                        </select>
+                    </label>
+                    <br><br>
+                    <label>
+                        Preferred animal gender:<br><br>
+                        <select name = "gender" id = "dog_gender">
+                            <option value = "invalid" disabled selected hidden> Select an option </option>
+                            <option value = "male">Male</option>
+                            <option value = "female">Female</option>
+                            <option value = "dnm" >Doesn't matter</option>
+                        </select>
+                        
+                    </label>
+                    <br><br>
+                    <label>
+                        Extra preferrences:
+                    </label>
+                    <br><br>
+                    <label>
+                        <input type="checkbox" name = "alongDogs" id = "dog_along">
+                        Needs to get along with other dogs
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name = "alongCats" id = "cat_along">
+                        Needs to get along with other cats
+                    </label>
+                    <br>
+                    <label>
+                        <input type="checkbox" name = "alongChild" id = "child_along">
+                        Needs to get along with small children
+                    </label>
+                    <br><br>
+                    <div class = "buttonContainer">
+                        <input type = "submit" value = "Submit" id = "submit">
+                        <input type = "reset" value = "Reset" id = "reset">
+                    </div>
+                    
+
+                </form>
+            </section>
+        </div>
